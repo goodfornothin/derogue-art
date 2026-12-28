@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blog | deRogue</title>
+<meta name="description" content="Interviews and notes from deRogue — partner connection, dance fitness, and movement practice. Every post, newest first.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="deRogue">
+<meta property="og:url" content="https://derogue.art/blog.html">
+<meta property="og:title" content="Blog | deRogue">
+<meta property="og:description" content="Interviews and notes from deRogue — partner connection, dance fitness, and movement practice. Every post, newest first.">
+<meta property="og:image" content="https://derogue.art/assets/social/derogue-og.png">
+<meta property="og:image:width" content="1414">
+<meta property="og:image:height" content="2000">
+<meta property="og:image:alt" content="deRogue — the art of connection">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blog | deRogue">
+<meta name="twitter:description" content="Interviews and notes from deRogue — partner connection, dance fitness, and movement practice. Every post, newest first.">
+<meta name="twitter:image" content="https://derogue.art/assets/social/derogue-og.png">
+<link rel="canonical" href="https://derogue.art/blog.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/assets/favicon-512.png" sizes="512x512">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,200;0,9..144,300;0,9..144,400;0,9..144,900;1,9..144,300&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  html {
+    --paper: #fbfaf7;
+    --paper-2: #f1efe9;
+    --ink: #111110;
+    --ink-soft: #55534e;
+    --rule: #d9d6cd;
+    --logo: #111110;
+    --accent: #111110;
+    --on-accent: #fbfaf7;
+    --display: "Fraunces", "Iowan Old Style", Georgia, serif;
+    --body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    html:not([data-theme="light"]):not([data-look]) {
+      --paper: #0e0e0d; --paper-2: #1a1a18; --ink: #efece4; --ink-soft: #a7a397;
+      --rule: #34332f; --logo: #efece4; --accent: #efece4; --on-accent: #0e0e0d;
+      color-scheme: dark;
+    }
+  }
+  html[data-theme="dark"]:not([data-look]),
+  html[data-look="night"] {
+    --paper: #0e0e0d; --paper-2: #1a1a18; --ink: #efece4; --ink-soft: #a7a397;
+    --rule: #34332f; --logo: #efece4; --accent: #efece4; --on-accent: #0e0e0d;
+    color-scheme: dark;
+  }
+  html[data-look="ink"] {
+    --paper: #fbfaf7; --paper-2: #f1efe9; --ink: #111110; --ink-soft: #55534e;
+    --rule: #d9d6cd; --logo: #111110; --accent: #111110; --on-accent: #fbfaf7;
+    color-scheme: light;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 400 1.0625rem/1.65 var(--body);
+    padding-inline: clamp(16px, 4vw, 48px);
+    transition: background-color .5s ease, color .5s ease;
+  }
+  img { max-width: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 1120px; margin-inline: auto; }
+
+  .logo-mark, .logo-word {
+    display: block; background-color: var(--logo);
+    -webkit-mask: var(--src) center / contain no-repeat;
+            mask: var(--src) center / contain no-repeat;
+    transition: background-color .5s ease;
+  }
+  .logo-mark { --src: url("/assets/derogue-mark.png"); aspect-ratio: 1011 / 1105; }
+  .logo-word { --src: url("/assets/derogue-wordmark.png"); aspect-ratio: 821 / 192; }
+
+  header.top {
+    position: sticky; top: env(safe-area-inset-top, 0px); z-index: 10;
+    background: var(--paper); border-bottom: 1px solid var(--rule);
+    margin-inline: calc(-1 * clamp(16px, 4vw, 48px));
+    padding: 12px clamp(16px, 4vw, 48px);
+    transition: background-color .5s ease, border-color .5s ease;
+  }
+  .top .wrap { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-right: auto; }
+  .brand .logo-mark { width: 34px; }
+  .brand .logo-word { width: 104px; }
+  nav.links { display: flex; gap: 22px; font-size: .9rem; }
+  nav.links a { text-decoration: none; color: var(--ink-soft); }
+  nav.links a:hover, nav.links a[aria-current="page"] { color: var(--ink); }
+  .theme-toggle {
+    width: 26px; height: 26px; border-radius: 50%; cursor: pointer; padding: 0;
+    border: 1px solid var(--rule); background: linear-gradient(90deg, #111110 50%, #fbfaf7 50%);
+  }
+  .theme-toggle:hover { outline: 2px solid var(--ink); outline-offset: 2px; }
+  @media (max-width: 720px) { nav.links { display: none; } }
+
+  .eyebrow { font: 500 .75rem/1.2 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
+  h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
+  h1 { font-size: clamp(2.4rem, 5.4vw, 4.2rem); line-height: .98; font-weight: 300; letter-spacing: -.02em; font-variation-settings: "opsz" 144; }
+  h1 b { font-weight: 900; }
+  .lede { font-size: clamp(1.05rem, 1.5vw, 1.2rem); color: var(--ink-soft); max-width: 52ch; margin: 18px 0 0; }
+
+  main.wrap { padding-block: clamp(40px, 7vw, 80px) clamp(48px, 8vw, 96px); }
+  .posts-grid { display: grid; gap: 18px; margin-top: 40px; }
+  .post-card {
+    display: grid; grid-template-columns: minmax(0, 1fr) clamp(96px, 22vw, 160px);
+    gap: 0; text-decoration: none; color: inherit;
+    background: var(--paper-2); border: 1px solid var(--rule); border-radius: 8px; overflow: hidden;
+    transition: background-color .5s ease, transform .2s ease;
+  }
+  .post-card:hover { transform: translateY(-2px); }
+  .post-body { padding: clamp(20px, 3vw, 28px); display: grid; gap: 10px; align-content: center; }
+  .post-tag { font: 500 .7rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); }
+  .post-card h2 { font-size: clamp(1.35rem, 2.4vw, 1.8rem); font-weight: 400; line-height: 1.15; }
+  .post-card p.excerpt { margin: 0; color: var(--ink-soft); font-size: .95rem; }
+  .post-thumb { width: 100%; height: 100%; object-fit: cover; object-position: center 28%; display: block; filter: grayscale(1); background: #111110; }
+  @media (max-width: 560px) {
+    .post-card { grid-template-columns: 1fr; }
+    .post-thumb { aspect-ratio: 9 / 16; max-height: 280px; }
+  }
+
+  footer { border-top: 1px solid var(--rule); padding-block: 48px 64px; display: grid; gap: 24px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: end; justify-content: space-between; }
+  footer .logo-word { width: 180px; }
+  footer p { margin: 0; color: var(--ink-soft); font-size: .9rem; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="deRogue home">
+      <span class="logo-mark" role="img" aria-label=""></span>
+      <span class="logo-word" role="img" aria-label="deRogue"></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="/#workshop">Workshop</a>
+      <a href="/#venue">Venue</a>
+      <a href="/#philosophy">Philosophy</a>
+      <a href="/#watch">Watch</a>
+      <a href="/#practice">Practice</a>
+      <a href="/#concepts">Concepts</a>
+      <a href="/#shop">Shop</a>
+      <a href="/blog.html" aria-current="page">Blog</a>
+    </nav>
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Toggle black and white theme" title="Toggle theme"></button>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <p class="eyebrow">Technique &amp; stories</p>
+  <h1>From the <b>blog.</b></h1>
+  <p class="lede">Interviews and notes from deRogue — partner connection, dance fitness, and movement practice. Every post, newest first.</p>
+
+  <div class="posts-grid">
+    <a class="post-card" href="blog/freestyle-dance-exercise.html" aria-label="Freestyle Dance Exercise">
+      <div class="post-body">
+        <span class="post-tag">Technique · Interview</span>
+        <h2>Freestyle Dance Exercise</h2>
+        <p class="excerpt">Freestyle dance exercise explores a few things that you will not get in a repetitive workout, and that is that, first of all, it makes your mind engage and find new routes, and that is what we want with the Rogue concepts, the deRogue concepts.</p>
+      </div>
+      <img class="post-thumb" src="assets/blog/freestyle-dance-exercise-reel-bw.jpg" width="360" height="640" alt="Black and white cover for the freestyle dance exercise reel" loading="lazy" decoding="async">
+    </a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <span class="logo-word" role="img" aria-label="deRogue"></span>
+      <p style="margin-top:12px">Partner connection workshops · London</p>
+    </div>
+    <p>A sister project of <a href="https://roguebachata.com/" target="_blank" rel="noopener">Rogue Bachata</a> · <a href="/">Home</a> · roguebachata@gmail.com</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var page = document.documentElement;
+    var toggle = document.getElementById("theme-toggle");
+    function current() {
+      var set = page.getAttribute("data-look");
+      if (set === "night" || set === "ink") return set;
+      var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      return dark ? "night" : "ink";
+    }
+    function paint() {
+      toggle.setAttribute("aria-pressed", String(current() === "night"));
+    }
+    function apply(look, save) {
+      if (look !== "ink" && look !== "night") look = "ink";
+      page.setAttribute("data-look", look);
+      if (save) { try { localStorage.setItem("derogue-look", look); } catch (e) {} }
+      paint();
+    }
+    var stored = null;
+    try { stored = localStorage.getItem("derogue-look"); } catch (e) {}
+    if (stored !== "ink" && stored !== "night") {
+      stored = null;
+      try { localStorage.removeItem("derogue-look"); } catch (e) {}
+    }
+    apply(stored || current(), false);
+    toggle.addEventListener("click", function () {
+      apply(current() === "night" ? "ink" : "night", true);
+    });
+    try { window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () { if (!stored) paint(); }); } catch (e) {}
+  })();
+</script>
+</body>
+</html>
